@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago | Festival Internacional de Cine de Mar del Plata</title>
+
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://use.typekit.net/ouu7efi.css">
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="header-contenido">
+
+            <a href="index.html">
+                <img
+                    class="logo"
+                    src="IMG/logo-mardecine.png"
+                    alt="Festival Internacional de Cine de Mar del Plata">
+            </a>
+
+            <nav aria-label="Navegación principal">
+
+                <ul class="menu">
+                    <li><a href="index.html">Festival</a></li>
+                    <li><a href="premios.html">Premios</a></li>
+                    <li><a href="actividades.html">Actividades</a></li>
+                    <li><a class="activo" href="entradas.html">Entradas</a></li>
+                    <li><a href="ubicacion.html">Ubicación</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="mis-compras.html">Mis compras</a></li>
+                </ul>
+
+            </nav>
+
+            <details class="menu-extra">
+
+                <summary aria-label="Menú">
+                    <span aria-hidden="true">☰</span>
+                </summary>
+
+                <nav class="menu-panel" aria-label="Menú adicional">
+
+                    <div class="enlaces-mobile">
+                        <a href="index.html">Festival</a>
+                        <a href="premios.html">Premios</a>
+                        <a href="actividades.html">Actividades</a>
+                        <a href="entradas.html">Entradas</a>
+                        <a href="ubicacion.html">Ubicación</a>
+                        <a href="faq.html">FAQ</a>
+                    </div>
+
+                    <a href="carrito.html">
+                        <span aria-hidden="true">🛒</span>
+                        Carrito
+                    </a>
+
+                    <a href="mis-compras.html">Mis compras</a>
+
+                </nav>
+
+            </details>
+
+        </div>
+
+    </header>
+
+
+    <main class="contenedor">
+
+        <section class="encabezado-pagina">
+
+            <h1>| PAGO</h1>
+
+            <p class="subtitulo-pagina">
+                Elegí tu medio de pago y revisá el total
+            </p>
+
+        </section>
+
+
+        <ol class="tp2-pasos" aria-label="Pasos de compra">
+
+            <li>1. Tus datos</li>
+
+            <li class="activo" aria-current="step">
+                2. Pago
+            </li>
+
+            <li>3. Confirmación</li>
+
+        </ol>
+
+
+        <div class="tp2-grilla tp2-compra">
+
+            <section class="tp2-panel">
+
+                <h2>Información de pago</h2>
+
+                <form
+                    class="tp2-formulario"
+                    action="confirmacion.html"
+                    method="get">
+
+                    <fieldset class="tp2-metodos">
+
+                        <legend>Medio de pago</legend>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="medio"
+                                value="tarjeta"
+                                checked>
+                            Tarjeta de crédito o débito
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="medio"
+                                value="billetera">
+                            Billetera virtual
+                        </label>
+
+                    </fieldset>
+
+
+                    <label for="tarjeta-numero">
+                        Número de tarjeta
+                    </label>
+
+                    <input
+                        id="tarjeta-numero"
+                        type="text"
+                        value="0000 0000 0000 0000"
+                        readonly>
+
+
+                    <label for="tarjeta-titular">
+                        Nombre del titular
+                    </label>
+
+                    <input
+                        id="tarjeta-titular"
+                        type="text"
+                        value="NOMBRE Y APELLIDO"
+                        readonly>
+
+
+                    <label for="tarjeta-vencimiento">
+                        Vencimiento
+                    </label>
+
+                    <input
+                        id="tarjeta-vencimiento"
+                        type="text"
+                        value="MM/AA"
+                        readonly>
+
+
+                    <label for="tarjeta-codigo">
+                        Código de seguridad
+                    </label>
+
+                    <input
+                        id="tarjeta-codigo"
+                        type="text"
+                        value="•••"
+                        readonly>
+
+
+                    <button class="tp2-boton" type="submit">
+                        Confirmar pedido de $13.000
+                    </button>
+
+                </form>
+
+
+                <a class="tp2-enlace" href="datos.html">
+                    Volver a tus datos
+                </a>
+
+            </section>
+
+
+            <aside class="tp2-panel tp2-suave">
+
+                <h2>Resumen de compra</h2>
+
+                <p>2 entradas para Sin placa · $10.000</p>
+
+                <p>1 pin Mar de Cine · $3.000</p>
+
+                <p class="tp2-total">
+                    Total (ARS)
+                    <strong>$13.000</strong>
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <img
+            class="lobo-footer"
+            src="IMG/lobo-footer.png"
+            alt="">
+
+        <div class="footer-contenido">
+
+            <div class="footer-newsletter">
+
+                <p class="footer-titulo">
+                    NO TE PIERDAS NADA
+                </p>
+
+                <p class="footer-texto">
+                    Recibí las novedades del Festival<br>
+                    @mardecineinternacional
+                </p>
+
+            </div>
+
+
+            <div class="footer-redes">
+
+                <h2>Seguinos</h2>
+
+                <p>
+                    <a href="https://www.instagram.com/mardelplataff/?hl=es" target="_blank">Instagram</a> ·
+                    <a href="https://www.facebook.com/mardelplatafilmfestival/" target="_blank">Facebook</a> ·
+                    <a href="https://www.youtube.com/c/MardelPlataFilmFestival" target="_blank">YouTube</a>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="footer-legal">
+            © 2026 Festival Internacional de Cine de Mar del Plata<br>
+            INCAA · Términos y condiciones · Política de privacidad
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
